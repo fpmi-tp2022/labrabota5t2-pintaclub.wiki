@@ -1,0 +1,1 @@
+File main.c stores whole source code of project.
