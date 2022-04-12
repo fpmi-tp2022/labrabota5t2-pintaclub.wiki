@@ -1,0 +1,1 @@
+Autopark application is created to implement orders for trucking, using its own truck park and drivers. Driver who implements the order gets 20 % of trucking price.
