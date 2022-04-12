@@ -1,0 +1,2 @@
+![Database scheme](https://github.com/fpmi-tp2022/labrabota5t2-pintaclub/blob/chernenkov.artem_feature_add-sql-script/autopark.png)
+[Database file](https://github.com/fpmi-tp2022/labrabota5t2-pintaclub/blob/chernenkov.artem_feature_add-sql-script/autopark.db)
